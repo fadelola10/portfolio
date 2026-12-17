@@ -35,7 +35,7 @@ function toggleTheme() {
 
 // ── TERMINAL TYPING ───────────────────────────────────────────
 const lines = ['Sysadmin / DevOps Junior', 'Cloud · Réseau · Sécurité', 'Disponible en alternance 🚀'];
-const comments = ['Administration Systèmes', 'Bachelor 3 – École PMN', 'Colombes (92)'];
+const comments = ['Administration Systèmes', 'Master 1 – INGETIS', 'Colombes (92)'];
 let li = 0, ci = 0, typing = true;
 
 function typeTerm() {
