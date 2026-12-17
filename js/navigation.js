@@ -77,7 +77,7 @@ function countUp(id, target, suffix) {
   }, 40);
 }
 function animateStats() {
-  countUp('s1', 6);
+  countUp('s1', 9);
   countUp('s2', 30, '+');
   countUp('s3', 2,  '+');
   countUp('s4', 4);
